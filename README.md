@@ -98,9 +98,4 @@ src/
 
 > **Security note:** Because this is a client-side app, any key in `VITE_*` variables is bundled into the frontend and visible to users. For production, route Cohere requests through a backend/proxy so the key is never exposed. The `.env` file is git-ignored and should never be committed.
 
-## License
 
-This project is open source and available under the [MIT License](LICENSE).
-=======
-# ChatBot
->>>>>>> bb54d12bae0ca0355c831b4541bc6aacef1efe9b
