@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # soft AI — React Chatbot
 
 A modern, responsive AI chatbot built with **React**, **Vite**, and **styled-components**, powered by the **Cohere** API. It supports light/dark themes, a typing animation, and multiple conversation modes (Jokes, Scientific Analysis, Information).
@@ -100,3 +101,6 @@ src/
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+=======
+# ChatBot
+>>>>>>> bb54d12bae0ca0355c831b4541bc6aacef1efe9b
